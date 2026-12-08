@@ -1,0 +1,20 @@
+{
+  "name": "agent_carryon",
+  "package": "agent-carryon",
+  "version": "1.0.0",
+  "title": "مكتبة agent_carryon للغة APL",
+  "description": "مكتبة carryon للغة APL. كلمات عربية للغة APL تلف حزمة carryon.",
+  "entry": "agent_carryon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agent-carryon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agent_carryon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agent_carryon"
+}
