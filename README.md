@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة agent_carryon للغة APL
 
 مكتبة carryon للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `carryon`.
